@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>RP – TP Linux : gestion des paquets | Adane Hamichi</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <script>try{var t=localStorage.getItem("theme");document.documentElement.setAttribute("data-theme",t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"))}catch(e){}</script>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-logo">AH<span class="dot">.</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">CV</a></li>
+      <li><a href="realisations.html" class="active">Réalisations professionnelles</a></li>
+      <li><a href="veille.html">Veille</a></li>
+      <li><a href="rectorat.html">Rectorat</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Passer en mode nuit">
+        <svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+        <svg class="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg>
+      </button>
+      <button class="burger" onclick="toggleMenu()" aria-label="Menu">&#9776;</button>
+    </div>
+  </nav>
+
+  <div class="page-hero">
+    <span class="tag">Réalisation professionnelle · En cours de formation</span>
+    <h1>TP Linux : gestion des paquets</h1>
+    <p>apt, dpkg, tar, dépôts APT</p>
+  </div>
+
+  <div class="rp-detail">
+    <div class="rp-comp-strip"><span class="comp-pill c1">B1.1</span><span class="comp-pill c2">B1.2</span></div>
+
+    <section class="rp-block">
+      <h2 class="section-title">Compétences <span class="accent">mobilisées</span></h2>
+      <div class="rpd-comps">
+        <div class="rpd-comp"><span class="comp-pill c1">B1.1</span><div><strong>Gérer le patrimoine informatique</strong><p>Gérer des sauvegardes</p><p class="rpd-why">copie de sauvegarde du fichier sources.list avant toute modification</p></div></div>
+        <div class="rpd-comp"><span class="comp-pill c2">B1.2</span><div><strong>Répondre aux incidents et aux demandes d&#x27;assistance et d&#x27;évolution</strong><p>Traiter des demandes concernant les services réseau et système</p><p class="rpd-why">installation des logiciels demandés (Okular, File Roller, VS Code), passage aux dépôts français et mise à jour du système</p></div></div>
+      </div>
+    </section>
+
+    <section class="rp-block">
+      <h2 class="section-title">Le <span class="accent">contexte</span></h2>
+      <p class="rpd-text">Installation de logiciels demandés depuis la logithèque et en ligne de commande, sauvegarde et modification du fichier des dépôts, mise à jour du système.</p>
+    </section>
+
+    <section class="rp-block">
+      <h2 class="section-title">Environnement <span class="accent">technologique</span></h2>
+      <div class="tech-tags"><span class="tech-tag">Ubuntu</span><span class="tech-tag">apt / apt-get / dpkg / tar</span></div>
+    </section>
+
+    <section class="rp-block">
+      <h2 class="section-title">Les <span class="accent">preuves</span></h2>
+      <p class="rpd-text" style="margin-bottom:20px;">Cliquez sur une capture pour l’agrandir.</p>
+      <div class="rpd-proofs">
+        <figure class="rpd-fig"><img src="img/rp/paquets-1.png" alt="Compte rendu — page 1" class="preuve-img" loading="lazy"><figcaption>Compte rendu — page 1</figcaption></figure>
+        <figure class="rpd-fig"><img src="img/rp/paquets-2.png" alt="Compte rendu — page 2" class="preuve-img" loading="lazy"><figcaption>Compte rendu — page 2</figcaption></figure>
+      </div>
+    </section>
+
+    <div style="text-align:center;margin:10px 0 60px;"><a href="realisations.html" class="btn-outline">← Retour aux réalisations</a></div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="nav-logo">AH<span class="dot">.</span></span>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/adane-hamichi-792073328/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:adane.hamichi@campus-la-chataigneraie.org">Email</a>
+      </div>
+      <p>© 2026 Adane Hamichi</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

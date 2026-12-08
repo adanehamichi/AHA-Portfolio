@@ -5,7 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Veille Technologique – Adane Hamichi</title>
   <link rel="stylesheet" href="style.css"/>
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <script>try{var t=localStorage.getItem("theme");document.documentElement.setAttribute("data-theme",t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"))}catch(e){}</script>
 </head>
 <body>
   <nav class="navbar">
@@ -16,10 +18,16 @@
       <li><a href="veille.html" class="active">Veille</a></li>
       <li><a href="rectorat.html">Rectorat</a></li>
     </ul>
-    <button class="burger" onclick="toggleMenu()" aria-label="Menu">&#9776;</button>
+    <div class="nav-right">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Passer en mode nuit">
+        <svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+        <svg class="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg>
+      </button>
+      <button class="burger" onclick="toggleMenu()" aria-label="Menu">&#9776;</button>
+    </div>
   </nav>
   <div class="page-hero">
-    <span class="tag">Compétence C6 · Développement professionnel</span>
+    <span class="tag">Compétence B1.6 · Développement professionnel</span>
     <h1>Veille <span class="accent">Technologique</span></h1>
     <p>Systèmes de Gestion de Bases de Données — Évolutions &amp; tendances 2025–2026</p>
   </div>
@@ -29,58 +37,129 @@
       <h2 class="section-title" style="margin-bottom:16px;">Méthodologie de <span class="accent">veille</span></h2>
       <p>Pour mener cette veille, j'ai utilisé diverses sources et outils afin de rester informé des dernières évolutions dans le domaine des SGBD :</p>
       <div class="veille-tools">
-        <div class="vtool"><span>📡</span><div><strong>Google Alerts</strong><br><small>Mots-clés : « SGBD », « NoSQL vs SQL », « base de données cloud »</small></div></div>
-        <div class="vtool"><span>🗂</span><div><strong>Flux RSS – Feedly</strong><br><small>Abonné à : ZDNet, Journal du Net, Developpez.com</small></div></div>
-        <div class="vtool"><span>💬</span><div><strong>Réseaux professionnels</strong><br><small>LinkedIn, Twitter/X, groupes spécialisés</small></div></div>
-        <div class="vtool"><span>📰</span><div><strong>Revues &amp; blogs</strong><br><small>Blog ANSI, MongoDB Blog, PostgreSQL Weekly</small></div></div>
+        <div class="vtool"><span>📡</span><div><strong>Alertes personnalisées</strong><br><small>Google Alerts : « fuite de données », « cyberattaque », « base de données »</small></div></div>
+        <div class="vtool"><span>🗂</span><div><strong>Flux RSS</strong><br><small>Feedly : Numerama, Le Monde Informatique, IT-Connect, ZATAZ</small></div></div>
+        <div class="vtool"><span>🏛</span><div><strong>Sites officiels</strong><br><small>CNIL, ANSSI / cybermalveillance.gouv.fr, communiqués des organisations touchées</small></div></div>
+        <div class="vtool"><span>🗄</span><div><strong>Mon site CyberNews</strong><br><small>Chaque news est résumée et enregistrée dans ma base MySQL, avec l’article archivé en PDF</small></div></div>
       </div>
     </div>
     <!-- THÉMATIQUE -->
     <div style="margin-top:48px;">
       <h2 class="section-title" style="margin-bottom:16px;">Thématique : <span class="accent">SGBD</span></h2>
       <p>Les Systèmes de Gestion de Bases de Données sont au cœur de toute application métier. Leur évolution impacte directement l'architecture logicielle, la performance, la sécurité et le coût des projets informatiques.</p>
+      <div class="bornage">
+        <h3 style="margin-bottom:6px;font-size:1rem;">Bornage</h3>
+        <p><strong>Sujet :</strong> les SGBD relationnels et NoSQL, leurs nouvelles versions, les outils d'administration (SSMS, Azure Data Studio), les ORM (Entity Framework Core) et la sécurité des données : cyberattaques et fuites de données visant des bases (Orange, France Travail, ANTS…), sanctions de la CNIL, injection SQL, chiffrement, sauvegardes.<br><strong>Période :</strong> de juillet 2025 à juin 2026.<br><strong>Hors périmètre :</strong> le Big Data et l'administration avancée des clusters.</p>
+      </div>
     </div>
     <!-- ARTICLES -->
     <div style="margin-top:40px;">
       <h2 class="section-title" style="margin-bottom:24px;">Articles <span class="accent">décodés</span></h2>
+      <p style="color:var(--text-muted);margin-bottom:18px;">Du plus récent au plus ancien — filtrer par axe du bornage :</p>
+      <div class="veille-filter" id="veilleFilter">
+        <button class="on" data-f="all">Toutes (38)</button>
+        <button data-f="Cyberattaques & fuites">Cyberattaques & fuites (18)</button>
+        <button data-f="RGPD & CNIL">RGPD & CNIL (4)</button>
+        <button data-f="Nouvelles versions de SGBD">Nouvelles versions de SGBD (6)</button>
+        <button data-f="IA & vecteurs">IA & vecteurs (3)</button>
+        <button data-f="Outils & écosystème">Outils & écosystème (7)</button>
+      </div>
       <div class="veille-articles">
-        <article class="varticle">
+        <article class="varticle" data-tag="Cyberattaques & fuites">
           <div class="varticle-header">
-            <span class="varticle-date">Nov. 2025</span>
-            <span class="varticle-tag">SQL vs NoSQL</span>
+            <span class="varticle-date">Juin 2026</span>
+            <span class="varticle-tag">Sauvegarde</span>
           </div>
-          <h3>PostgreSQL 17 : la révolution des index et du partitionnement</h3>
-          <p>La version 17 de PostgreSQL apporte des améliorations majeures sur le partitionnement, les index et les performances de requêtes parallélisées. Le partitionnement déclaratif devient plus flexible et performant.</p>
-          <a href="https://www.postgresql.org/about/news/postgresql-17-released/" target="_blank" rel="noopener" class="rp-link">Source →</a>
+          <h3>Rançongiciels : les bases de données en première ligne</h3>
+          <p>Les attaques par rançongiciel ciblent en priorité les serveurs de bases de données et leurs sauvegardes. L'ANSSI rappelle l'importance de sauvegardes régulières, déconnectées du réseau et testées (règle 3-2-1) pour garantir la reprise d'activité.</p>
+          <a href="https://cyber.gouv.fr/publications" target="_blank" rel="noopener" class="rp-link">Source ANSSI →</a>
         </article>
-        <article class="varticle">
+        <article class="varticle" data-tag="Outils & écosystème">
           <div class="varticle-header">
-            <span class="varticle-date">Déc. 2025</span>
-            <span class="varticle-tag">Cloud</span>
+            <span class="varticle-date">Mai 2026</span>
+            <span class="varticle-tag">Analytique</span>
           </div>
-          <h3>Le marché des SGBD cloud dépasse 80 Mds$ en 2025</h3>
-          <p>Le marché mondial des bases de données cloud atteint un record historique porté par AWS, Azure et GCP. Les SGBD managés (RDS, Cosmos DB, Cloud SQL) dominent le paysage enterprise.</p>
-          <a href="https://www.gartner.com/en/information-technology" target="_blank" rel="noopener" class="rp-link">Source Gartner →</a>
+          <h3>DuckDB s'impose pour l'analyse de données embarquée</h3>
+          <p>DuckDB, base analytique « in-process » (à la manière de SQLite pour l'OLAP), permet d'interroger directement des fichiers CSV, Parquet ou JSON en SQL, sans serveur. Elle est de plus en plus adoptée pour le reporting et la data science.</p>
+          <a href="https://duckdb.org/why_duckdb" target="_blank" rel="noopener" class="rp-link">Source DuckDB →</a>
         </article>
-        <article class="varticle">
+        <article class="varticle" data-tag="Outils & écosystème">
           <div class="varticle-header">
-            <span class="varticle-date">Jan. 2026</span>
-            <span class="varticle-tag">NoSQL</span>
+            <span class="varticle-date">Mai 2026</span>
+            <span class="varticle-tag">Outils</span>
           </div>
-          <h3>MongoDB 8 : la base documentaire accélère les transactions ACID</h3>
-          <p>MongoDB 8 renforce la prise en charge native des transactions ACID multi-documents, rapprochant les bases NoSQL du niveau de fiabilité traditionnellement réservé aux SGBDR.</p>
-          <a href="https://www.mongodb.com/blog" target="_blank" rel="noopener" class="rp-link">Source MongoDB →</a>
+          <h3>SSMS 21 et suivants : l'outil d'administration SQL Server modernisé</h3>
+          <p>SQL Server Management Studio est désormais basé sur le shell de Visual Studio 2022 : application 64 bits, thème sombre, intégration Git et installation via le Visual Studio Installer, avec l'arrivée progressive d'un assistant Copilot.</p>
+          <a href="https://learn.microsoft.com/fr-fr/sql/ssms/sql-server-management-studio-ssms" target="_blank" rel="noopener" class="rp-link">Source Microsoft →</a>
         </article>
-        <article class="varticle">
+        <article class="varticle" data-tag="Cyberattaques & fuites">
           <div class="varticle-header">
-            <span class="varticle-date">Fév. 2026</span>
+            <span class="varticle-date">Avr. 2026</span>
+            <span class="varticle-tag">Fuite de données</span>
+          </div>
+          <h3>Piratage de l&#x27;ANTS : des données personnelles de millions d&#x27;usagers exposées</h3>
+          <p>Le 15 avril 2026, le portail de l&#x27;Agence nationale des titres sécurisés (ANTS), qui centralise les démarches de cartes d&#x27;identité, passeports et permis de conduire, a été victime d&#x27;une cyberattaque. Le ministère de l&#x27;Intérieur confirme que 11,7 millions de comptes sont concernés.</p>
+          <p class="varticle-author">Philippe Leroy</p>
+          <div class="varticle-links"><a href="https://www.silicon.fr/cybersecurite-1371/piratage-ants-des-millions-usagers-exposes-226765" target="_blank" rel="noopener" class="rp-link">Source →</a><a href="docs/veille/AHA_ANTS.pdf" target="_blank" rel="noopener" class="rp-link">Article archivé (PDF) →</a></div>
+        </article>
+        <article class="varticle" data-tag="Cyberattaques & fuites">
+          <div class="varticle-header">
+            <span class="varticle-date">Avr. 2026</span>
+            <span class="varticle-tag">Fuite de données</span>
+          </div>
+          <h3>Zara : une faille de cybersécurité chez un sous-traitant fait trembler le géant de la mode</h3>
+          <p>Inditex, le groupe espagnol propriétaire de Zara, Pull&amp;Bear et Stradivarius, a confirmé une violation de sécurité sur ses bases de données transactionnelles.</p>
+          <p class="varticle-author">Alexandre Boero</p>
+          <div class="varticle-links"><a href="https://www.clubic.com/actualite-609244-zara-une-faille-de-cybersecurite-chez-un-sous-traitant-fait-trembler-le-geant-de-la-mode.html" target="_blank" rel="noopener" class="rp-link">Source →</a><a href="docs/veille/AHA_ZARA.pdf" target="_blank" rel="noopener" class="rp-link">Article archivé (PDF) →</a></div>
+        </article>
+        <article class="varticle" data-tag="RGPD & CNIL">
+          <div class="varticle-header">
+            <span class="varticle-date">Avr. 2026</span>
+            <span class="varticle-tag">RGPD</span>
+          </div>
+          <h3>Le guide RGPD du développeur de la CNIL</h3>
+          <p>La CNIL met à disposition un guide pratique pour intégrer la protection des données dès la conception : minimisation des champs en base, durées de conservation, gestion des accès et pseudonymisation des données personnelles.</p>
+          <a href="https://www.cnil.fr/fr/guide-rgpd-du-developpeur" target="_blank" rel="noopener" class="rp-link">Source CNIL →</a>
+        </article>
+        <article class="varticle" data-tag="Outils & écosystème">
+          <div class="varticle-header">
+            <span class="varticle-date">Avr. 2026</span>
+            <span class="varticle-tag">Écosystème</span>
+          </div>
+          <h3>SQL Server 2025 : l'intégration native d'Azure et du Machine Learning</h3>
+          <p>Microsoft SQL Server 2025 intègre des capacités de scoring ML directement en T-SQL, rapprochant l'analyse prédictive de la couche données. Pertinent pour les environnements .NET/ASP.NET Core.</p>
+          <a href="https://learn.microsoft.com/fr-fr/sql/sql-server/" target="_blank" rel="noopener" class="rp-link">Source Microsoft →</a>
+        </article>
+        <article class="varticle" data-tag="Cyberattaques & fuites">
+          <div class="varticle-header">
+            <span class="varticle-date">Mars 2026</span>
+            <span class="varticle-tag">Fuite de données</span>
+          </div>
+          <h3>Détention d&#x27;armes à feu : le ministère de l&#x27;Intérieur confirme une fuite de données provenant de son site</h3>
+          <p>Le ministère de l&#x27;Intérieur a confirmé le piratage du Système d&#x27;Information sur les Armes (SIA), où un hacker a accédé au compte d&#x27;une entreprise utilisatrice et extrait des données commerciales concernant environ 62 511 armes, incluant les données personnelles de propriétaires ainsi que des informations sur des transactions.</p>
+          <p class="varticle-author">Gaël Lombart</p>
+          <div class="varticle-links"><a href="https://www.leparisien.fr/high-tech/detention-darmes-a-feu-le-ministere-de-linterieur-confirme-une-fuite-de-donnees-provenant-de-son-site-30-03-" target="_blank" rel="noopener" class="rp-link">Source →</a><a href="docs/veille/AHA_Arme.pdf" target="_blank" rel="noopener" class="rp-link">Article archivé (PDF) →</a></div>
+        </article>
+        <article class="varticle" data-tag="Cyberattaques & fuites">
+          <div class="varticle-header">
+            <span class="varticle-date">Mars 2026</span>
+            <span class="varticle-tag">Fuite de données</span>
+          </div>
+          <h3>Les données personnelles de 774.000 étudiants compromises après le piratage d&#x27;un des systèmes d&#x27;informations du CNOUS</h3>
+          <p>Les données personnelles de 774 000 étudiants et anciens étudiants ont été compromises après le piratage de la plateforme mesrdv.etudiant.gouv.fr, utilisée pour prendre rendez-vous avec les services sociaux et logements des Crous.</p>
+          <p class="varticle-author">Xavier Demagny</p>
+          <div class="varticle-links"><a href="https://www.ici.fr/infos/faits-divers-justice/les-donnees-personnelles-de-774-000-etudiants-compromises-apres-le-piratage-d-un-des-systemes-d-in" target="_blank" rel="noopener" class="rp-link">Source →</a><a href="docs/veille/AHA_CNOUS.pdf" target="_blank" rel="noopener" class="rp-link">Article archivé (PDF) →</a></div>
+        </article>
+        <article class="varticle" data-tag="Cyberattaques & fuites">
+          <div class="varticle-header">
+            <span class="varticle-date">Mars 2026</span>
             <span class="varticle-tag">Sécurité</span>
           </div>
-          <h3>Chiffrement en transit et au repos : les nouvelles normes SGBD</h3>
-          <p>Les réglementations RGPD et NIS2 imposent un chiffrement systématique des données au repos et en transit. SQL Server, PostgreSQL et Oracle renforcent leur TDE et TLS par défaut.</p>
-          <a href="https://www.cnil.fr/fr/securite-des-donnees" target="_blank" rel="noopener" class="rp-link">Source CNIL →</a>
+          <h3>L'injection SQL reste dans le Top 10 OWASP</h3>
+          <p>Malgré l'usage généralisé des ORM, les failles d'injection figurent toujours parmi les risques majeurs des applications web. Les requêtes paramétrées (comme celles générées par Entity Framework) et la validation des entrées restent les premières protections.</p>
+          <a href="https://owasp.org/Top10/" target="_blank" rel="noopener" class="rp-link">Source OWASP →</a>
         </article>
-        <article class="varticle">
+        <article class="varticle" data-tag="IA & vecteurs">
           <div class="varticle-header">
             <span class="varticle-date">Mars 2026</span>
             <span class="varticle-tag">IA</span>
@@ -89,14 +168,264 @@
           <p>L'intégration d'index vectoriels dans les SGBD (pgvector pour PostgreSQL, Atlas Vector Search pour MongoDB) ouvre la voie à des requêtes sémantiques directement en base, sans pipeline externe.</p>
           <a href="https://github.com/pgvector/pgvector" target="_blank" rel="noopener" class="rp-link">Source pgvector →</a>
         </article>
-        <article class="varticle">
+        <article class="varticle" data-tag="Cyberattaques & fuites">
           <div class="varticle-header">
-            <span class="varticle-date">Avr. 2026</span>
-            <span class="varticle-tag">Écosystème</span>
+            <span class="varticle-date">Févr. 2026</span>
+            <span class="varticle-tag">Cyberattaque</span>
           </div>
-          <h3>SQL Server 2025 : l'intégration native d'Azure et du Machine Learning</h3>
-          <p>Microsoft SQL Server 2025 intègre des capacités de scoring ML directement en T-SQL, rapprochant l'analyse prédictive de la couche données. Pertinent pour les environnements .NET/ASP.NET Core.</p>
-          <a href="https://learn.microsoft.com/fr-fr/sql/sql-server/" target="_blank" rel="noopener" class="rp-link">Source Microsoft →</a>
+          <h3>Réglo Mobile : fuite de données clients</h3>
+          <p>Le 28 février 2026, ZATAZ rapporte qu’une cyberattaque a touché Réglo Mobile, un opérateur virtuel français utilisant le réseau de SFR. L’incident provient d’un sous‑traitant compromis, entraînant une fuite de données personnelles de clients.</p>
+          <p class="varticle-author">Damien Bancal</p>
+          <div class="varticle-links"><a href="https://www.zataz.com/fuite-de-donnees-chez-reglo-mobile/" target="_blank" rel="noopener" class="rp-link">Source →</a><a href="docs/veille/AHA_RegloMobile.pdf" target="_blank" rel="noopener" class="rp-link">Article archivé (PDF) →</a></div>
+        </article>
+        <article class="varticle" data-tag="Cyberattaques & fuites">
+          <div class="varticle-header">
+            <span class="varticle-date">Févr. 2026</span>
+            <span class="varticle-tag">Fuite de données</span>
+          </div>
+          <h3>Fuite de données de patients</h3>
+          <p>Le 27 février 2026, Le Figaro révèle une fuite massive de données personnelles concernant des milliers de patients, à la suite d’une cyberattaque visant un prestataire de santé français.</p>
+          <p class="varticle-author">Le Figaro</p>
+          <div class="varticle-links"><a href="https://www.lefigaro.fr/secteur/high-tech/nom-telephone-voire-annotations-du-medecin-fuite-massive-de-donnees-personnelles-de-patients-apres-une-cyberattaque-20260227" target="_blank" rel="noopener" class="rp-link">Source →</a><a href="docs/veille/AHA_MinistereSante.pdf" target="_blank" rel="noopener" class="rp-link">Article archivé (PDF) →</a></div>
+        </article>
+        <article class="varticle" data-tag="Outils & écosystème">
+          <div class="varticle-header">
+            <span class="varticle-date">Févr. 2026</span>
+            <span class="varticle-tag">Outils</span>
+          </div>
+          <h3>Azure Data Studio retiré le 28 février 2026</h3>
+          <p>Microsoft met fin à Azure Data Studio et recommande l'extension MSSQL pour Visual Studio Code, qui reprend l'exploration des bases, l'éditeur de requêtes et la conception de tables. SSMS reste l'outil de référence pour l'administration.</p>
+          <a href="https://learn.microsoft.com/fr-fr/azure-data-studio/whats-happening-azure-data-studio" target="_blank" rel="noopener" class="rp-link">Source Microsoft →</a>
+        </article>
+        <article class="varticle" data-tag="Cyberattaques & fuites">
+          <div class="varticle-header">
+            <span class="varticle-date">Févr. 2026</span>
+            <span class="varticle-tag">Sécurité</span>
+          </div>
+          <h3>Chiffrement en transit et au repos : les nouvelles normes SGBD</h3>
+          <p>Les réglementations RGPD et NIS2 imposent un chiffrement systématique des données au repos et en transit. SQL Server, PostgreSQL et Oracle renforcent leur TDE et TLS par défaut.</p>
+          <a href="https://www.cnil.fr/fr/securite-des-donnees" target="_blank" rel="noopener" class="rp-link">Source CNIL →</a>
+        </article>
+        <article class="varticle" data-tag="RGPD & CNIL">
+          <div class="varticle-header">
+            <span class="varticle-date">Févr. 2026</span>
+            <span class="varticle-tag">Sanction CNIL</span>
+          </div>
+          <h3>CNIL : 487 millions d’euros d’amendes en 2025</h3>
+          <p>Bilan 2025 de la CNIL : 83 sanctions pour un montant record de 487 M€, dont 475 M€ pour Google et Shein pour non-respect des règles sur les cookies.</p>
+          <p class="varticle-author">Martin Clavey, Next</p>
+          <div class="varticle-links"><a href="docs/veille/AHA_CNIL_Bilan2025.pdf" target="_blank" rel="noopener" class="rp-link">Article archivé (PDF) →</a></div>
+        </article>
+        <article class="varticle" data-tag="RGPD & CNIL">
+          <div class="varticle-header">
+            <span class="varticle-date">Janv. 2026</span>
+            <span class="varticle-tag">Sanction CNIL</span>
+          </div>
+          <h3>France Travail condamné à 5 millions d&#x27;euros après une fuite massive</h3>
+          <p>La CNIL a condamné France Travail à une amende de 5 millions d&#x27;euros suite à une cyberattaque survenue en mars 2024. Cette attaque a exposé les données personnelles de 36,8 millions de personnes, dont les noms, prénoms, numéros de sécurité sociale, adresses e-mail et postales, ainsi que les numéros de téléphone.</p>
+          <p class="varticle-author">CNIL / Commission nationale de l&#x27;informatique et des libertés</p>
+          <div class="varticle-links"><a href="https://www.usine-digitale.fr/cybersecurite/france-travail-368-millions-de-victimes-de-la-fuite-de-donnees-la-cnil-fustige-un-systeme-dinformation-defaillant.ENZ75P6UWZEARJPCHA2OZ2GTPE.html" target="_blank" rel="noopener" class="rp-link">Source →</a><a href="docs/veille/AHA_FranceTravail.pdf" target="_blank" rel="noopener" class="rp-link">Article archivé (PDF) →</a></div>
+        </article>
+        <article class="varticle" data-tag="IA & vecteurs">
+          <div class="varticle-header">
+            <span class="varticle-date">Janv. 2026</span>
+            <span class="varticle-tag">IA & vecteurs</span>
+          </div>
+          <h3>Amazon S3 Vectors disponible pour tous</h3>
+          <p>AWS rend disponible S3 Vectors, un stockage objet capable d’enregistrer et d’interroger des vecteurs : jusqu’à 2 milliards de vecteurs par index et des requêtes en moins de 100 ms.</p>
+          <p class="varticle-author">InfoQ</p>
+          <div class="varticle-links"><a href="https://www.infoq.com/news/2026/01/aws-s3-vectors-ga/" target="_blank" rel="noopener" class="rp-link">Source →</a><a href="docs/veille/AHA_S3Vectors.pdf" target="_blank" rel="noopener" class="rp-link">Article archivé (PDF) →</a></div>
+        </article>
+        <article class="varticle" data-tag="Cyberattaques & fuites">
+          <div class="varticle-header">
+            <span class="varticle-date">Janv. 2026</span>
+            <span class="varticle-tag">Vulnérabilité</span>
+          </div>
+          <h3>VMware vCenter : la CVE-2024-37079 est activement exploitée d&#x27;après la CISA</h3>
+          <p>La CISA (Cybersecurity and Infrastructure Security Agency) a ajouté la CVE-2024-37079 à son catalogue des vulnérabilités connues et exploitées (KEV), confirmant que cette faille de sécurité présente dans VMware vCenter Server est désormais activement exploitée par des cybercriminels.</p>
+          <p class="varticle-author">IT-Connect / Florian BURNEL</p>
+          <div class="varticle-links"><a href="https://www.it-connect.fr/vmware-vcenter-la-cve-2024-37079-est-activement-exploitee-dapres-la-cisa/" target="_blank" rel="noopener" class="rp-link">Source →</a><a href="docs/veille/AHA_VmWare.pdf" target="_blank" rel="noopener" class="rp-link">Article archivé (PDF) →</a></div>
+        </article>
+        <article class="varticle" data-tag="IA & vecteurs">
+          <div class="varticle-header">
+            <span class="varticle-date">Janv. 2026</span>
+            <span class="varticle-tag">IA & vecteurs</span>
+          </div>
+          <h3>ScyllaDB intègre la recherche vectorielle à sa base managée</h3>
+          <p>ScyllaDB ajoute la recherche vectorielle directement à sa plateforme cloud X Cloud, pour éviter aux entreprises d’ajouter une base spécialisée lors du développement d’applications d’IA.</p>
+          <p class="varticle-author">Eric Avidon, TechTarget</p>
+          <div class="varticle-links"><a href="docs/veille/AHA_ScyllaDB.pdf" target="_blank" rel="noopener" class="rp-link">Article archivé (PDF) →</a></div>
+        </article>
+        <article class="varticle" data-tag="Nouvelles versions de SGBD">
+          <div class="varticle-header">
+            <span class="varticle-date">Janv. 2026</span>
+            <span class="varticle-tag">Maintenance</span>
+          </div>
+          <h3>Fin de support de MySQL 8.0 : migrer vers MySQL 8.4 LTS</h3>
+          <p>Oracle arrête le support de MySQL 8.0 en avril 2026. Les organisations doivent migrer vers la branche 8.4 LTS (ou les versions Innovation 9.x) pour continuer à recevoir les correctifs de sécurité, un enjeu direct de continuité de service.</p>
+          <a href="https://dev.mysql.com/doc/refman/8.4/en/" target="_blank" rel="noopener" class="rp-link">Source MySQL →</a>
+        </article>
+        <article class="varticle" data-tag="Nouvelles versions de SGBD">
+          <div class="varticle-header">
+            <span class="varticle-date">Janv. 2026</span>
+            <span class="varticle-tag">NoSQL</span>
+          </div>
+          <h3>MongoDB 8 : la base documentaire accélère les transactions ACID</h3>
+          <p>MongoDB 8 renforce la prise en charge native des transactions ACID multi-documents, rapprochant les bases NoSQL du niveau de fiabilité traditionnellement réservé aux SGBDR.</p>
+          <a href="https://www.mongodb.com/blog" target="_blank" rel="noopener" class="rp-link">Source MongoDB →</a>
+        </article>
+        <article class="varticle" data-tag="RGPD & CNIL">
+          <div class="varticle-header">
+            <span class="varticle-date">Janv. 2026</span>
+            <span class="varticle-tag">Sanction CNIL</span>
+          </div>
+          <h3>Free et Free Mobile sanctionnés à 42 millions d’euros</h3>
+          <p>La CNIL a prononcé 27 M€ d’amende contre Free Mobile et 15 M€ contre Free après la fuite de 24 millions de contrats d’abonnés en 2024 : authentification au VPN insuffisante et sécurité des données défaillante.</p>
+          <p class="varticle-author">Haas Avocats</p>
+          <div class="varticle-links"><a href="https://www.haas-avocats.com/contentieux/sanctions/violation-de-donnees-chez-free-sanction-record-de-la-cnil/" target="_blank" rel="noopener" class="rp-link">Source →</a><a href="docs/veille/AHA_FreeSanction.pdf" target="_blank" rel="noopener" class="rp-link">Article archivé (PDF) →</a></div>
+        </article>
+        <article class="varticle" data-tag="Cyberattaques & fuites">
+          <div class="varticle-header">
+            <span class="varticle-date">Déc. 2025</span>
+            <span class="varticle-tag">Cyberattaque</span>
+          </div>
+          <h3>La Poste subit une attaque DDoS</h3>
+          <p>La Poste annonce que toutes ses activités fonctionnent de nouveau normalement après la cyberattaque subie depuis lundi, y compris le suivi des colis, même si quelques références peuvent encore manquer.</p>
+          <p class="varticle-author">Sophie Auvigne</p>
+          <div class="varticle-links"><a href="https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/info-franceinfo-cyberattaque-contre-la-poste-toute-l-activite-a-repris-normalement-y-compris-le-suivi-des-colis_7701898.html" target="_blank" rel="noopener" class="rp-link">Source →</a><a href="docs/veille/AHA_LaPoste.pdf" target="_blank" rel="noopener" class="rp-link">Article archivé (PDF) →</a></div>
+        </article>
+        <article class="varticle" data-tag="Outils & écosystème">
+          <div class="varticle-header">
+            <span class="varticle-date">Déc. 2025</span>
+            <span class="varticle-tag">Cloud</span>
+          </div>
+          <h3>Databricks rachète Neon, Snowflake rachète Crunchy Data : la bataille du PostgreSQL managé</h3>
+          <p>Les géants de la donnée investissent massivement dans PostgreSQL : Databricks a acquis Neon (Postgres serverless) et Snowflake a acquis Crunchy Data, afin de proposer une base transactionnelle directement à côté de leurs plateformes analytiques et IA.</p>
+          <a href="https://www.databricks.com/company/newsroom" target="_blank" rel="noopener" class="rp-link">Source Databricks →</a>
+        </article>
+        <article class="varticle" data-tag="Outils & écosystème">
+          <div class="varticle-header">
+            <span class="varticle-date">Déc. 2025</span>
+            <span class="varticle-tag">Cloud</span>
+          </div>
+          <h3>Le marché des SGBD cloud dépasse 80 Mds$ en 2025</h3>
+          <p>Le marché mondial des bases de données cloud atteint un record historique porté par AWS, Azure et GCP. Les SGBD managés (RDS, Cosmos DB, Cloud SQL) dominent le paysage enterprise.</p>
+          <a href="https://www.gartner.com/en/information-technology" target="_blank" rel="noopener" class="rp-link">Source Gartner →</a>
+        </article>
+        <article class="varticle" data-tag="Cyberattaques & fuites">
+          <div class="varticle-header">
+            <span class="varticle-date">Déc. 2025</span>
+            <span class="varticle-tag">Fuite de données</span>
+          </div>
+          <h3>Vol de données chez MédecinDirect</h3>
+          <p>La plateforme de téléconsultation MédecinDirect a subi une cyberattaque ayant permis l’accès aux données personnelles et médicales d’environ 285 000 utilisateurs.</p>
+          <p class="varticle-author">Romain Delacroix</p>
+          <div class="varticle-links"><a href="https://leparticulier.lefigaro.fr/securite-sociale-mutuelle/une-plateforme-de-teleconsultation-piratee-les-donnees-medicales-de-285-000-patients-potentiellement-volees-20251205" target="_blank" rel="noopener" class="rp-link">Source →</a><a href="docs/veille/AHA_MedecinDirect.pdf" target="_blank" rel="noopener" class="rp-link">Article archivé (PDF) →</a></div>
+        </article>
+        <article class="varticle" data-tag="Cyberattaques & fuites">
+          <div class="varticle-header">
+            <span class="varticle-date">Nov. 2025</span>
+            <span class="varticle-tag">Fuite de données</span>
+          </div>
+          <h3>Vol de données chez OpenAI après l&#x27;attaque d&#x27;un partenaire</h3>
+          <p>OpenAI a été touché par une fuite de données à cause d’un piratage chez son partenaire Mixpanel, utilisé pour analyser l’usage de l’API. Le 8 novembre, des hackers ont réussi une attaque de smishing contre des employés de Mixpanel et ont accédé à leurs systèmes.</p>
+          <p class="varticle-author">John E. Dunn, CSO</p>
+          <div class="varticle-links"><a href="https://www.lemondeinformatique.fr/actualites/lire-dell-pro-max-gb10-une-station-de-travail-taillee-pour-l-ia-98601.html" target="_blank" rel="noopener" class="rp-link">Source →</a><a href="docs/veille/AHA_OpenAI.pdf" target="_blank" rel="noopener" class="rp-link">Article archivé (PDF) →</a></div>
+        </article>
+        <article class="varticle" data-tag="Cyberattaques & fuites">
+          <div class="varticle-header">
+            <span class="varticle-date">Nov. 2025</span>
+            <span class="varticle-tag">Fuite de données</span>
+          </div>
+          <h3>FFF : vol de données des licenciés</h3>
+          <p>La Fédération française de football (FFF) a annoncé avoir été victime d’un acte de cybermalveillance visant le logiciel utilisé par les clubs pour gérer leurs licenciés. Un pirate a réussi à accéder au système en utilisant un compte compromis.</p>
+          <p class="varticle-author">FFF</p>
+          <div class="varticle-links"><a href="https://www.fff.fr/article/15831-communique-du-26-novembre-relatif-au-vol-de-donnees.html" target="_blank" rel="noopener" class="rp-link">Source →</a><a href="docs/veille/AHA_FFF.pdf" target="_blank" rel="noopener" class="rp-link">Article archivé (PDF) →</a></div>
+        </article>
+        <article class="varticle" data-tag="Nouvelles versions de SGBD">
+          <div class="varticle-header">
+            <span class="varticle-date">Nov. 2025</span>
+            <span class="varticle-tag">NoSQL</span>
+          </div>
+          <h3>Redis 8 revient à l'open source face au fork Valkey</h3>
+          <p>Après le changement de licence de 2024 qui avait donné naissance au fork Valkey (Linux Foundation), Redis 8 redevient open source sous licence AGPLv3 et intègre nativement JSON, la recherche et les séries temporelles.</p>
+          <a href="https://redis.io/blog/" target="_blank" rel="noopener" class="rp-link">Source Redis →</a>
+        </article>
+        <article class="varticle" data-tag="Nouvelles versions de SGBD">
+          <div class="varticle-header">
+            <span class="varticle-date">Nov. 2025</span>
+            <span class="varticle-tag">ORM</span>
+          </div>
+          <h3>Entity Framework Core 10 : type vectoriel et JSON natif pour SQL Server</h3>
+          <p>Sortie avec .NET 10 (version LTS), EF Core 10 prend en charge les nouveaux types vector et json de SQL Server 2025 / Azure SQL, ajoute l'opérateur LeftJoin en LINQ et les filtres de requête nommés. Directement lié à la stack utilisée chez Veoneer.</p>
+          <a href="https://learn.microsoft.com/fr-fr/ef/core/what-is-new/ef-core-10.0/whatsnew" target="_blank" rel="noopener" class="rp-link">Source Microsoft →</a>
+        </article>
+        <article class="varticle" data-tag="Cyberattaques & fuites">
+          <div class="varticle-header">
+            <span class="varticle-date">Oct. 2025</span>
+            <span class="varticle-tag">Fuite de données</span>
+          </div>
+          <h3>Intrusion dans le système de la FFTir</h3>
+          <p>Le 20 octobre 2025, la Fédération Française de Tir (FFTir) a détecté une intrusion non-autorisée dans son système ITAC. Les serveurs ITAC et EDEN ont été déconnectés. Les autorités compétentes ont été informées et une plainte déposée.</p>
+          <p class="varticle-author">Hugues Senger</p>
+          <div class="varticle-links"><a href="https://www.fftir.org/communication-relative-a-un-incident-de-securite/" target="_blank" rel="noopener" class="rp-link">Source →</a><a href="docs/veille/AHA_Federation_Francaise_Tir.pdf" target="_blank" rel="noopener" class="rp-link">Article archivé (PDF) →</a></div>
+        </article>
+        <article class="varticle" data-tag="Outils & écosystème">
+          <div class="varticle-header">
+            <span class="varticle-date">Oct. 2025</span>
+            <span class="varticle-tag">Tendances</span>
+          </div>
+          <h3>Stack Overflow Survey 2025 : PostgreSQL reste le SGBD préféré des développeurs</h3>
+          <p>Pour la troisième année consécutive, PostgreSQL est la base de données la plus utilisée et la plus appréciée des développeurs interrogés, devant MySQL, SQLite et SQL Server. Redis progresse fortement côté cache.</p>
+          <a href="https://survey.stackoverflow.co/2025/" target="_blank" rel="noopener" class="rp-link">Source Stack Overflow →</a>
+        </article>
+        <article class="varticle" data-tag="Nouvelles versions de SGBD">
+          <div class="varticle-header">
+            <span class="varticle-date">Oct. 2025</span>
+            <span class="varticle-tag">SQL</span>
+          </div>
+          <h3>PostgreSQL 18 : I/O asynchrones, uuidv7() et colonnes générées virtuelles</h3>
+          <p>PostgreSQL 18 introduit un sous-système d'entrées/sorties asynchrones qui accélère les lectures, la fonction uuidv7() pour des identifiants triables dans le temps, les colonnes générées virtuelles par défaut et l'authentification OAuth.</p>
+          <a href="https://www.postgresql.org/docs/18/release-18.html" target="_blank" rel="noopener" class="rp-link">Source PostgreSQL →</a>
+        </article>
+        <article class="varticle" data-tag="Cyberattaques & fuites">
+          <div class="varticle-header">
+            <span class="varticle-date">Oct. 2025</span>
+            <span class="varticle-tag">Fuite de données</span>
+          </div>
+          <h3>Fuite de données chez Mango</h3>
+          <p>Le 14 octobre 2025, Mango a informé ses clients d’une fuite de données personnelles due à un prestataire externe. Les systèmes internes de la marque n’ont pas été compromis. Certains consommateurs français pourraient être concernés.</p>
+          <p class="varticle-author">Amine Baba Aissa</p>
+          <div class="varticle-links"><a href="https://www.numerama.com/cyberguerre/2095859-mango-annonce-une-fuite-de-ses-donnees-clients-mais-rassurez-vous-ses-systemes-sont-intacts.html" target="_blank" rel="noopener" class="rp-link">Source →</a><a href="docs/veille/AHA_Mango.pdf" target="_blank" rel="noopener" class="rp-link">Article archivé (PDF) →</a></div>
+        </article>
+        <article class="varticle" data-tag="Nouvelles versions de SGBD">
+          <div class="varticle-header">
+            <span class="varticle-date">Sept. 2025</span>
+            <span class="varticle-tag">SQL vs NoSQL</span>
+          </div>
+          <h3>PostgreSQL 17 : la révolution des index et du partitionnement</h3>
+          <p>La version 17 de PostgreSQL apporte des améliorations majeures sur le partitionnement, les index et les performances de requêtes parallélisées. Le partitionnement déclaratif devient plus flexible et performant.</p>
+          <a href="https://www.postgresql.org/about/news/postgresql-17-released/" target="_blank" rel="noopener" class="rp-link">Source →</a>
+        </article>
+        <article class="varticle" data-tag="Cyberattaques & fuites">
+          <div class="varticle-header">
+            <span class="varticle-date">Sept. 2025</span>
+            <span class="varticle-tag">Cyberattaque</span>
+          </div>
+          <h3>Cyberattaque contre les hôpitaux publics des Hauts-de-France</h3>
+          <p>Une cyberattaque a visé les serveurs d’hôpitaux publics des Hauts-de-France, permettant à des pirates d’accéder à des données d’identité de patients (nom, prénom, âge, éventuellement téléphone ou mail). Les dossiers médicaux n’ont pas été touchés.</p>
+          <p class="varticle-author">Agence Régionale de Santé (Hauts-de-France)</p>
+          <div class="varticle-links"><a href="https://www.hauts-de-france.ars.sante.fr/une-cyberattaque-dirigee-contre-les-donnees-didentite-des-patients-des-hopitaux-publics-de-la" target="_blank" rel="noopener" class="rp-link">Source →</a><a href="docs/veille/AHA_ARS_Haut_De_France.pdf" target="_blank" rel="noopener" class="rp-link">Article archivé (PDF) →</a></div>
+        </article>
+        <article class="varticle" data-tag="Cyberattaques & fuites">
+          <div class="varticle-header">
+            <span class="varticle-date">Juil. 2025</span>
+            <span class="varticle-tag">Cyberattaque</span>
+          </div>
+          <h3>Orange victime d&#x27;une cyberattaque</h3>
+          <p>Fin juillet, Orange a été victime d’une cyberattaque qu’il avait initialement présentée comme sans conséquence pour les données de ses clients. À la mi-août, 4 Go de données clients ont été publiés sur le dark web par le groupe « Warlock ».</p>
+          <p class="varticle-author">Aurélien Defer</p>
+          <div class="varticle-links"><a href="https://www.usine-digitale.fr/article/orange-dans-la-tourmente-apres-que-deux-cyberattaques-en-juillet-ont-fait-fuiter-des-donnees.N2236546" target="_blank" rel="noopener" class="rp-link">Source →</a><a href="docs/veille/AHA_Orange.pdf" target="_blank" rel="noopener" class="rp-link">Article archivé (PDF) →</a></div>
         </article>
       </div>
     </div>
@@ -112,9 +441,9 @@
       </ul>
     </div>
     <!-- CONCLUSION -->
-    <div style="margin-top:40px;padding:28px;border-radius:18px;background:rgba(255,107,53,0.06);border-left:4px solid var(--accent);">
+    <div style="margin-top:40px;padding:28px;border-radius:18px;background:rgba(91,138,107,0.08);border-left:4px solid var(--accent);">
       <h3 style="margin-bottom:8px;">Conclusion</h3>
-      <p style="color:var(--text-muted);">Cette veille m'a permis de maintenir une vision actualisée du paysage SGBD, d'identifier les tendances (cloud, IA vectorielle, NoSQL ACID) et de mieux comprendre les choix techniques opérés en entreprise lors de mon stage. Elle contribue directement à la compétence <strong>C6 – Développement professionnel continu</strong>.</p>
+      <p style="color:var(--text-muted);">Cette veille m'a permis de maintenir une vision actualisée du paysage SGBD, d'identifier les tendances (cloud, IA vectorielle, NoSQL ACID, sécurité et sauvegardes, évolution des outils Microsoft) et de mieux comprendre les choix techniques opérés en entreprise lors de mon stage. Elle contribue directement à la compétence <strong>B1.6 – Organiser son développement professionnel</strong>.</p>
     </div>
   </div>
   <footer class="footer">
@@ -128,7 +457,11 @@
     </div>
   </footer>
   <script>
-    function toggleMenu(){document.getElementById('navLinks').classList.toggle('open');}
+    document.querySelectorAll('#veilleFilter button').forEach(b=>b.addEventListener('click',()=>{
+      document.querySelectorAll('#veilleFilter button').forEach(x=>x.classList.toggle('on',x===b));
+      document.querySelectorAll('.varticle').forEach(a=>a.classList.toggle('hide',b.dataset.f!=='all'&&a.dataset.tag!==b.dataset.f));
+    }));
   </script>
+  <script src="script.js"></script>
 </body>
 </html>

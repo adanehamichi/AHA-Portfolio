@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>RP – TP TrueNAS : un NAS pour les sauvegardes | Adane Hamichi</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <script>try{var t=localStorage.getItem("theme");document.documentElement.setAttribute("data-theme",t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"))}catch(e){}</script>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-logo">AH<span class="dot">.</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">CV</a></li>
+      <li><a href="realisations.html" class="active">Réalisations professionnelles</a></li>
+      <li><a href="veille.html">Veille</a></li>
+      <li><a href="rectorat.html">Rectorat</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Passer en mode nuit">
+        <svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+        <svg class="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg>
+      </button>
+      <button class="burger" onclick="toggleMenu()" aria-label="Menu">&#9776;</button>
+    </div>
+  </nav>
+
+  <div class="page-hero">
+    <span class="tag">Réalisation professionnelle · En cours de formation</span>
+    <h1>TP TrueNAS : un NAS pour les sauvegardes</h1>
+    <p>Serveur NAS virtualisé, SMB, RAID1, cron</p>
+  </div>
+
+  <div class="rp-detail">
+    <div class="rp-comp-strip"><span class="comp-pill c1">B1.1</span><span class="comp-pill c5">B1.5</span></div>
+
+    <section class="rp-block">
+      <h2 class="section-title">Compétences <span class="accent">mobilisées</span></h2>
+      <div class="rpd-comps">
+        <div class="rpd-comp"><span class="comp-pill c1">B1.1</span><div><strong>Gérer le patrimoine informatique</strong><p>Gérer des sauvegardes ; Vérifier les conditions de la continuité d&#x27;un service informatique</p><p class="rpd-why">sauvegardes quotidiennes vers le NAS, miroir RAID1 sur deux disques, différence entre synchronisation et sauvegarde face à un rançongiciel</p></div></div>
+        <div class="rpd-comp"><span class="comp-pill c1">B1.1</span><div><strong>Gérer le patrimoine informatique</strong><p>Mettre en place et vérifier les niveaux d&#x27;habilitation associés à un service</p><p class="rpd-why">utilisateurs et droits d&#x27;accès au partage SMB</p></div></div>
+        <div class="rpd-comp"><span class="comp-pill c5">B1.5</span><div><strong>Mettre à disposition des utilisateurs un service informatique</strong><p>Déployer un service ; Accompagner les utilisateurs dans la mise en place d&#x27;un service</p><p class="rpd-why">installation du NAS, automatisation par cron, compte rendu et présentation orale</p></div></div>
+      </div>
+    </section>
+
+    <section class="rp-block">
+      <h2 class="section-title">Le <span class="accent">contexte</span></h2>
+      <p class="rpd-text">Mise en place d&#x27;un NAS TrueNAS virtualisé pour centraliser les sauvegardes quotidiennes d&#x27;un poste Ubuntu sur un partage SMB, avec un miroir RAID1.</p>
+    </section>
+
+    <section class="rp-block">
+      <h2 class="section-title">Environnement <span class="accent">technologique</span></h2>
+      <div class="tech-tags"><span class="tech-tag">TrueNAS SCALE</span><span class="tech-tag">VirtualBox</span><span class="tech-tag">SMB</span><span class="tech-tag">RAID1</span><span class="tech-tag">cron</span></div>
+    </section>
+
+    <section class="rp-block">
+      <h2 class="section-title">Les <span class="accent">preuves</span></h2>
+      <p class="rpd-text" style="margin-bottom:20px;">Cliquez sur une capture pour l’agrandir.</p>
+      <div class="rpd-proofs">
+        <figure class="rpd-fig"><img src="img/rp/truenas-1.png" alt="Disques détectés par TrueNAS" class="preuve-img" loading="lazy"><figcaption>Disques détectés par TrueNAS</figcaption></figure>
+        <figure class="rpd-fig"><img src="img/rp/truenas-2.png" alt="Tableau de bord TrueNAS" class="preuve-img" loading="lazy"><figcaption>Tableau de bord TrueNAS</figcaption></figure>
+        <figure class="rpd-fig"><img src="img/rp/truenas-3.png" alt="Partage SMB créé" class="preuve-img" loading="lazy"><figcaption>Partage SMB créé</figcaption></figure>
+        <figure class="rpd-fig"><img src="img/rp/truenas-4.png" alt="Sauvegarde vers le partage depuis le poste client" class="preuve-img" loading="lazy"><figcaption>Sauvegarde vers le partage depuis le poste client</figcaption></figure>
+      </div>
+    </section>
+
+    <div style="text-align:center;margin:10px 0 60px;"><a href="realisations.html" class="btn-outline">← Retour aux réalisations</a></div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="nav-logo">AH<span class="dot">.</span></span>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/adane-hamichi-792073328/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:adane.hamichi@campus-la-chataigneraie.org">Email</a>
+      </div>
+      <p>© 2026 Adane Hamichi</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

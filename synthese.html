@@ -5,7 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Tableau de Synthèse E5 – Adane Hamichi</title>
   <link rel="stylesheet" href="style.css"/>
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <script>try{var t=localStorage.getItem("theme");document.documentElement.setAttribute("data-theme",t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"))}catch(e){}</script>
 </head>
 <body>
   <nav class="navbar">
@@ -16,10 +18,16 @@
       <li><a href="veille.html">Veille</a></li>
       <li><a href="rectorat.html">Rectorat</a></li>
     </ul>
-    <button class="burger" onclick="toggleMenu()" aria-label="Menu">&#9776;</button>
+    <div class="nav-right">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Passer en mode nuit">
+        <svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+        <svg class="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg>
+      </button>
+      <button class="burger" onclick="toggleMenu()" aria-label="Menu">&#9776;</button>
+    </div>
   </nav>
   <div class="page-hero">
-    <span class="tag">Épreuve E5 · Session 2026</span>
+    <span class="tag">Épreuve E5 · Session 2027</span>
     <h1>Tableau de <span class="accent">Synthèse</span></h1>
     <p>Récapitulatif des réalisations professionnelles — BTS SIO SLAM</p>
   </div>
@@ -59,12 +67,12 @@
           <tr>
             <th style="min-width:220px;">Réalisation professionnelle</th>
             <th style="min-width:110px;">Période</th>
-            <th>C1 · Patrimoine informatique</th>
-            <th>C2 · Incidents &amp; demandes</th>
-            <th>C3 · Présence en ligne</th>
-            <th>C4 · Mode projet</th>
-            <th>C5 · Service à disposition</th>
-            <th>C6 · Dév. professionnel</th>
+            <th>B1.1 · Patrimoine informatique</th>
+            <th>B1.2 · Incidents &amp; demandes</th>
+            <th>B1.3 · Présence en ligne</th>
+            <th>B1.4 · Mode projet</th>
+            <th>B1.5 · Service à disposition</th>
+            <th>B1.6 · Dév. professionnel</th>
           </tr>
         </thead>
         <tbody>
@@ -72,7 +80,7 @@
             <td colspan="8">Réalisations en cours de formation</td>
           </tr>
           <tr>
-            <td>Étude et mise en place de base de données</td>
+            <td>TP SQL</td>
             <td>2025–2026</td>
             <td><span class="check">✓</span></td>
             <td><span class="empty"></span></td>
@@ -82,7 +90,7 @@
             <td><span class="empty"></span></td>
           </tr>
           <tr>
-            <td>Veille informationnelle</td>
+            <td>Veille technologique</td>
             <td>2025–2026</td>
             <td><span class="empty"></span></td>
             <td><span class="empty"></span></td>
@@ -92,7 +100,7 @@
             <td><span class="check">✓</span></td>
           </tr>
           <tr>
-            <td>Création d'applications console (Rubik's Cube, Drapeau…)</td>
+            <td>Création d&#x27;applications console</td>
             <td>2025–2026</td>
             <td><span class="empty"></span></td>
             <td><span class="empty"></span></td>
@@ -112,9 +120,19 @@
             <td><span class="check">✓</span></td>
           </tr>
           <tr>
-            <td>Mise en place d'un site web dynamique</td>
+            <td>Mise en place d&#x27;un site web CyberNews</td>
             <td>2025–2026</td>
             <td><span class="empty"></span></td>
+            <td><span class="empty"></span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="check">✓</span></td>
+          </tr>
+          <tr>
+            <td>Mise en ligne d&#x27;un site web + FOG Project</td>
+            <td>2025–2026</td>
+            <td><span class="check">✓</span></td>
             <td><span class="empty"></span></td>
             <td><span class="check">✓</span></td>
             <td><span class="check">✓</span></td>
@@ -122,17 +140,7 @@
             <td><span class="empty"></span></td>
           </tr>
           <tr>
-            <td>Mise en ligne d'un site web + FOG Project</td>
-            <td>2025–2026</td>
-            <td><span class="check">✓</span></td>
-            <td><span class="empty"></span></td>
-            <td><span class="check">✓</span></td>
-            <td><span class="check">✓</span></td>
-            <td><span class="check">✓</span></td>
-            <td><span class="empty"></span></td>
-          </tr>
-          <tr>
-            <td>Création d'un compte professionnel LinkedIn</td>
+            <td>Création d&#x27;un compte professionnel LinkedIn</td>
             <td>2025–2026</td>
             <td><span class="empty"></span></td>
             <td><span class="empty"></span></td>
@@ -152,16 +160,6 @@
             <td><span class="check">✓</span></td>
           </tr>
           <tr>
-            <td>TP CMS</td>
-            <td>2025–2026</td>
-            <td><span class="empty"></span></td>
-            <td><span class="empty"></span></td>
-            <td><span class="check">✓</span></td>
-            <td><span class="check">✓</span></td>
-            <td><span class="check">✓</span></td>
-            <td><span class="empty"></span></td>
-          </tr>
-          <tr>
             <td>W3C → Exploiter un référentiel</td>
             <td>2025–2026</td>
             <td><span class="check">✓</span></td>
@@ -171,31 +169,171 @@
             <td><span class="empty"></span></td>
             <td><span class="check">✓</span></td>
           </tr>
-          <tr class="section-header">
-            <td colspan="8">Réalisations en milieu professionnel – 1ʳᵉ année</td>
+          <tr>
+            <td>TD Droits utilisateurs SQL (LCD)</td>
+            <td>2025–2026</td>
+            <td><span class="check">✓</span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="empty"></span></td>
+            <td><span class="empty"></span></td>
+            <td><span class="empty"></span></td>
+            <td><span class="empty"></span></td>
           </tr>
           <tr>
-            <td>Stage ADP – Aéroports de Paris (2 semaines)</td>
-            <td>2025</td>
+            <td>TP Linux : utilisateurs, groupes et permissions</td>
+            <td>2025–2026</td>
+            <td><span class="check">✓</span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="empty"></span></td>
+            <td><span class="empty"></span></td>
+            <td><span class="empty"></span></td>
+            <td><span class="empty"></span></td>
+          </tr>
+          <tr>
+            <td>TP Windows : utilisateurs, groupes et droits NTFS</td>
+            <td>2025–2026</td>
+            <td><span class="check">✓</span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="empty"></span></td>
+            <td><span class="empty"></span></td>
+            <td><span class="empty"></span></td>
+            <td><span class="empty"></span></td>
+          </tr>
+          <tr>
+            <td>TP Linux : gestion des paquets</td>
+            <td>2025–2026</td>
+            <td><span class="check">✓</span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="empty"></span></td>
+            <td><span class="empty"></span></td>
+            <td><span class="empty"></span></td>
+            <td><span class="empty"></span></td>
+          </tr>
+          <tr>
+            <td>TP Partage Samba</td>
+            <td>2025–2026</td>
+            <td><span class="check">✓</span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="empty"></span></td>
+            <td><span class="empty"></span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="empty"></span></td>
+          </tr>
+          <tr>
+            <td>TP TrueNAS : un NAS pour les sauvegardes</td>
+            <td>2025–2026</td>
+            <td><span class="check">✓</span></td>
             <td><span class="empty"></span></td>
             <td><span class="empty"></span></td>
             <td><span class="empty"></span></td>
             <td><span class="check">✓</span></td>
             <td><span class="empty"></span></td>
+          </tr>
+          <tr>
+            <td>Plan de sauvegarde sur 5 ans</td>
+            <td>2025–2026</td>
+            <td><span class="check">✓</span></td>
+            <td><span class="empty"></span></td>
+            <td><span class="empty"></span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="empty"></span></td>
+            <td><span class="empty"></span></td>
+          </tr>
+          <tr>
+            <td>TP Apache sous Ubuntu</td>
+            <td>2025–2026</td>
+            <td><span class="empty"></span></td>
+            <td><span class="empty"></span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="empty"></span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="empty"></span></td>
+          </tr>
+          <tr>
+            <td>TP Serveur IIS</td>
+            <td>2025–2026</td>
+            <td><span class="check">✓</span></td>
+            <td><span class="empty"></span></td>
+            <td><span class="empty"></span></td>
+            <td><span class="empty"></span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="empty"></span></td>
+          </tr>
+          <tr>
+            <td>TD Mentions légales et RGPD</td>
+            <td>2025–2026</td>
+            <td><span class="check">✓</span></td>
+            <td><span class="empty"></span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="empty"></span></td>
+            <td><span class="empty"></span></td>
+            <td><span class="empty"></span></td>
+          </tr>
+          <tr>
+            <td>Site WordPress (CMS)</td>
+            <td>2025–2026</td>
+            <td><span class="empty"></span></td>
+            <td><span class="empty"></span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="empty"></span></td>
+          </tr>
+          <tr>
+            <td>Site e-commerce CyberShop</td>
+            <td>2025–2026</td>
+            <td><span class="empty"></span></td>
+            <td><span class="empty"></span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="empty"></span></td>
+          </tr>
+          <tr>
+            <td>Missions OWASP et injection SQL</td>
+            <td>2025–2026</td>
+            <td><span class="check">✓</span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="empty"></span></td>
+            <td><span class="empty"></span></td>
+            <td><span class="empty"></span></td>
+            <td><span class="check">✓</span></td>
+          </tr>
+          <tr>
+            <td>Formation JavaScript (Scrimba)</td>
+            <td>2025–2026</td>
+            <td><span class="empty"></span></td>
+            <td><span class="empty"></span></td>
+            <td><span class="empty"></span></td>
+            <td><span class="empty"></span></td>
+            <td><span class="empty"></span></td>
+            <td><span class="check">✓</span></td>
+          </tr>
+          <tr class="section-header">
+            <td colspan="8">Réalisations en milieu professionnel – 1ʳᵉ année</td>
+          </tr>
+          <tr>
+            <td>Stage Veoneer – Application web CHSCT (5 semaines)</td>
+            <td>26/05/26 au 26/06/26</td>
+            <td><span class="check">✓</span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="check">✓</span></td>
             <td><span class="check">✓</span></td>
           </tr>
           <tr class="section-header">
             <td colspan="8">Réalisations en milieu professionnel – 2ᵉ année</td>
           </tr>
           <tr>
-            <td>Stage Veoneer – Application CHSCT (5 semaines)</td>
-            <td>Mai–Juin 2026</td>
-            <td><span class="check">✓</span></td>
-            <td><span class="check">✓</span></td>
-            <td><span class="check">✓</span></td>
-            <td><span class="check">✓</span></td>
-            <td><span class="check">✓</span></td>
-            <td><span class="check">✓</span></td>
+            <td>Stage Veoneer – 2ᵉ année (à venir)</td>
+            <td>À venir</td>
+            <td><span class="empty"></span></td>
+            <td><span class="empty"></span></td>
+            <td><span class="empty"></span></td>
+            <td><span class="empty"></span></td>
+            <td><span class="empty"></span></td>
+            <td><span class="empty"></span></td>
           </tr>
         </tbody>
       </table>
@@ -205,32 +343,32 @@
       <h2 class="section-title" style="margin-bottom:24px;">Référentiel des <span class="accent">compétences</span></h2>
       <div class="edu-grid" style="margin:0;">
         <div class="edu-card">
-          <div class="edu-year">C1</div>
+          <div class="edu-year">B1.1</div>
           <h3>Gérer le patrimoine informatique</h3>
           <p class="edu-detail">Recenser les ressources, exploiter les référentiels, vérifier les habilitations, assurer la continuité, gérer les sauvegardes, vérifier les règles d'utilisation.</p>
         </div>
         <div class="edu-card">
-          <div class="edu-year">C2</div>
+          <div class="edu-year">B1.2</div>
           <h3>Répondre aux incidents &amp; demandes</h3>
           <p class="edu-detail">Collecter, suivre et orienter les demandes. Traiter les incidents réseau, système et applicatifs.</p>
         </div>
         <div class="edu-card">
-          <div class="edu-year">C3</div>
+          <div class="edu-year">B1.3</div>
           <h3>Développer la présence en ligne</h3>
           <p class="edu-detail">Valoriser l'image de l'organisation, référencer les services, mesurer la visibilité, faire évoluer le site web.</p>
         </div>
         <div class="edu-card">
-          <div class="edu-year">C4</div>
+          <div class="edu-year">B1.4</div>
           <h3>Travailler en mode projet</h3>
           <p class="edu-detail">Analyser les objectifs, planifier les activités, évaluer les indicateurs et analyser les écarts.</p>
         </div>
         <div class="edu-card">
-          <div class="edu-year">C5</div>
+          <div class="edu-year">B1.5</div>
           <h3>Mettre à disposition un service</h3>
           <p class="edu-detail">Réaliser les tests d'intégration et d'acceptation, déployer un service, accompagner les utilisateurs.</p>
         </div>
         <div class="edu-card">
-          <div class="edu-year">C6</div>
+          <div class="edu-year">B1.6</div>
           <h3>Développement professionnel</h3>
           <p class="edu-detail">Mettre en place un environnement d'apprentissage personnel, veille informationnelle, gérer son identité professionnelle.</p>
         </div>
@@ -247,8 +385,6 @@
       <p>© 2026 Adane Hamichi</p>
     </div>
   </footer>
-  <script>
-    function toggleMenu(){document.getElementById('navLinks').classList.toggle('open');}
-  </script>
+  <script src="script.js"></script>
 </body>
 </html>

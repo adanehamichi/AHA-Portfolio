@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>RP – Site e-commerce CyberShop | Adane Hamichi</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <script>try{var t=localStorage.getItem("theme");document.documentElement.setAttribute("data-theme",t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"))}catch(e){}</script>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-logo">AH<span class="dot">.</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">CV</a></li>
+      <li><a href="realisations.html" class="active">Réalisations professionnelles</a></li>
+      <li><a href="veille.html">Veille</a></li>
+      <li><a href="rectorat.html">Rectorat</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Passer en mode nuit">
+        <svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+        <svg class="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg>
+      </button>
+      <button class="burger" onclick="toggleMenu()" aria-label="Menu">&#9776;</button>
+    </div>
+  </nav>
+
+  <div class="page-hero">
+    <span class="tag">Réalisation professionnelle · En cours de formation</span>
+    <h1>Site e-commerce CyberShop</h1>
+    <p>Boutique PHP / MySQL réalisée en équipe</p>
+  </div>
+
+  <div class="rp-detail">
+    <div class="rp-comp-strip"><span class="comp-pill c3">B1.3</span><span class="comp-pill c4">B1.4</span><span class="comp-pill c5">B1.5</span></div>
+
+    <section class="rp-block">
+      <h2 class="section-title">Compétences <span class="accent">mobilisées</span></h2>
+      <div class="rpd-comps">
+        <div class="rpd-comp"><span class="comp-pill c3">B1.3</span><div><strong>Développer la présence en ligne de l&#x27;organisation</strong><p>Participer à la valorisation de l&#x27;image de l&#x27;organisation sur les médias numériques</p><p class="rpd-why">charte graphique (palette verte et or, Georgia / Trebuchet MS) appliquée à tout le site</p></div></div>
+        <div class="rpd-comp"><span class="comp-pill c3">B1.3</span><div><strong>Développer la présence en ligne de l&#x27;organisation</strong><p>Participer à l&#x27;évolution d&#x27;un site Web exploitant les données de l&#x27;organisation</p><p class="rpd-why">catalogue de produits alimenté par la base cybershop</p></div></div>
+        <div class="rpd-comp"><span class="comp-pill c4">B1.4</span><div><strong>Travailler en mode projet</strong><p>Analyser les objectifs et les modalités d&#x27;organisation d&#x27;un projet ; Planifier les activités</p><p class="rpd-why">travail en équipe sur GitHub : versions v1.0 à v2.1.1 puis fusion de nos modifications</p></div></div>
+        <div class="rpd-comp"><span class="comp-pill c5">B1.5</span><div><strong>Mettre à disposition des utilisateurs un service informatique</strong><p>Déployer un service</p><p class="rpd-why">mise en service du site avec sa base de données</p></div></div>
+      </div>
+    </section>
+
+    <section class="rp-block">
+      <h2 class="section-title">Le <span class="accent">contexte</span></h2>
+      <p class="rpd-text">Boutique de vêtements réalisée en binôme avec un dépôt GitHub partagé : catalogue alimenté par une base MySQL, filtres Homme / Femme, page de contact, et une charte graphique verte et or.</p>
+    </section>
+
+    <section class="rp-block">
+      <h2 class="section-title">Environnement <span class="accent">technologique</span></h2>
+      <div class="tech-tags"><span class="tech-tag">PHP / PDO</span><span class="tech-tag">MySQL</span><span class="tech-tag">HTML / CSS</span><span class="tech-tag">Git / GitHub</span></div>
+    </section>
+
+    <section class="rp-block">
+      <h2 class="section-title">Les <span class="accent">preuves</span></h2>
+      <p class="rpd-text" style="margin-bottom:20px;">Cliquez sur une capture pour l’agrandir.</p>
+      <div class="rpd-proofs">
+        <figure class="rpd-fig"><img src="img/rp/cybershop-accueil.png" alt="Page d&#x27;accueil et catalogue" class="preuve-img" loading="lazy"><figcaption>Page d&#x27;accueil et catalogue</figcaption></figure>
+        <figure class="rpd-fig"><img src="img/rp/cybershop-femme.png" alt="Filtre Femme" class="preuve-img" loading="lazy"><figcaption>Filtre Femme</figcaption></figure>
+        <figure class="rpd-fig"><img src="img/rp/cybershop-contact.png" alt="Page de contact" class="preuve-img" loading="lazy"><figcaption>Page de contact</figcaption></figure>
+        <figure class="rpd-fig"><img src="img/rp/shop-db.png" alt="Table des produits" class="preuve-img" loading="lazy"><figcaption>Table des produits</figcaption></figure>
+        <figure class="rpd-fig"><img src="img/rp/shop-git.png" alt="Historique Git du projet en équipe" class="preuve-img" loading="lazy"><figcaption>Historique Git du projet en équipe</figcaption></figure>
+      </div>
+    </section>
+
+    <div style="text-align:center;margin:10px 0 60px;"><a href="realisations.html" class="btn-outline">← Retour aux réalisations</a></div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="nav-logo">AH<span class="dot">.</span></span>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/adane-hamichi-792073328/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:adane.hamichi@campus-la-chataigneraie.org">Email</a>
+      </div>
+      <p>© 2026 Adane Hamichi</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

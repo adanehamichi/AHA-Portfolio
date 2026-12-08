@@ -5,7 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Documents Officiels – Adane Hamichi</title>
   <link rel="stylesheet" href="style.css"/>
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <script>try{var t=localStorage.getItem("theme");document.documentElement.setAttribute("data-theme",t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"))}catch(e){}</script>
 </head>
 <body>
   <nav class="navbar">
@@ -16,84 +18,106 @@
       <li><a href="veille.html">Veille</a></li>
       <li><a href="rectorat.html" class="active">Rectorat</a></li>
     </ul>
-    <button class="burger" onclick="toggleMenu()" aria-label="Menu">&#9776;</button>
+    <div class="nav-right">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Passer en mode nuit">
+        <svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+        <svg class="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg>
+      </button>
+      <button class="burger" onclick="toggleMenu()" aria-label="Menu">&#9776;</button>
+    </div>
   </nav>
+
   <div class="page-hero">
-    <span class="tag">Épreuves E5 &amp; E6 · Session 2026</span>
+    <span class="tag">Épreuves E5 &amp; E6 · Session 2027</span>
     <h1>Documents <span class="accent">Officiels</span></h1>
-    <p>Documents à destination du jury et du rectorat</p>
+    <p>Documents à télécharger pour le dossier</p>
   </div>
+
   <div class="rect-section">
-    <h2 class="section-title" style="margin-bottom:20px;">Épreuve <span class="accent">E5</span> – Bloc 1</h2>
-    <p class="rect-desc">Le tableau de synthèse et les fiches de réalisations professionnelles constituent le dossier E5. Ils sont accessibles via les pages dédiées du portfolio.</p>
+    <h2 class="section-title" style="margin-bottom:20px;">Épreuve <span class="accent">E5</span></h2>
+
+    <h3 style="margin-bottom:14px;">Tableau de synthèse</h3>
     <div class="rect-grid">
-      <a href="synthese.html" class="rect-card">
+      <a href="#" class="rect-card" data-syn-open>
         <div class="rect-icon">📊</div>
         <h3>Tableau de synthèse E5</h3>
-        <p>Tableau croisé : réalisations × compétences C1–C6</p>
-        <span class="rect-tag">Page du portfolio</span>
+        <p>Visionner le tableau au format Excel</p>
+        <span class="rect-tag">Visionner</span>
       </a>
-      <a href="realisations.html" class="rect-card">
-        <div class="rect-icon">📋</div>
-        <h3>Fiches de réalisations</h3>
-        <p>Liste complète des RPs avec contexte et compétences</p>
-        <span class="rect-tag">Page du portfolio</span>
-      </a>
-      <div class="rect-card">
-        <div class="rect-icon">📑</div>
-        <h3>Tableau E5 (format XLS)</h3>
-        <p>Tableau de synthèse au format tableur, téléchargeable</p>
-        <span class="rect-tag" style="color:var(--text-muted);">Document à fournir</span>
-      </div>
-    </div>
-    <h2 class="section-title" style="margin-top:56px;margin-bottom:20px;">Épreuve <span class="accent">E6</span> – Bloc 2</h2>
-    <p class="rect-desc">L'épreuve E6 porte sur la présentation du projet de fin d'études et des stages en entreprise.</p>
-    <div class="rect-grid">
-      <div class="rect-card">
-        <div class="rect-icon">📄</div>
-        <h3>Attestation de stage – 1ʳᵉ année</h3>
-        <p>ADP Aéroports de Paris – 2 semaines</p>
-        <span class="rect-tag" style="color:var(--text-muted);">Document à fournir</span>
-      </div>
-      <div class="rect-card">
-        <div class="rect-icon">📄</div>
-        <h3>Attestation de stage – 2ᵉ année</h3>
-        <p>Veoneer – 5 semaines (26/05–26/06/2026)</p>
-        <span class="rect-tag" style="color:var(--text-muted);">Document à fournir</span>
-      </div>
-      <div class="rect-card">
-        <div class="rect-icon">📑</div>
-        <h3>Rapport de stage Veoneer</h3>
-        <p>Rapport détaillé : application CHSCT, ASP.NET Core, C#, SQL Server</p>
-        <span class="rect-tag" style="color:var(--text-muted);">Document à fournir</span>
-      </div>
-    </div>
-    <h2 class="section-title" style="margin-top:56px;margin-bottom:20px;">Autres <span class="accent">documents</span></h2>
-    <div class="rect-grid">
-      <div class="rect-card">
-        <div class="rect-icon">🎓</div>
-        <h3>Certificats de certification</h3>
-        <p>PIX · RGPD · Cisco Packet Tracer</p>
-        <span class="rect-tag" style="color:var(--text-muted);">Document à fournir</span>
-      </div>
-      <a href="rp-veoneer.html" class="rect-card">
-        <div class="rect-icon">💻</div>
-        <h3>Fiche RP – Stage Veoneer</h3>
-        <p>Détail complet : contexte, environnement, missions</p>
-        <span class="rect-tag">Page du portfolio</span>
-      </a>
-      <a href="veille.html" class="rect-card">
-        <div class="rect-icon">📡</div>
-        <h3>Veille technologique</h3>
-        <p>SGBD — Articles, méthodologie et analyse</p>
-        <span class="rect-tag">Page du portfolio</span>
+      <a href="tableau-synthese-e5.xlsx" class="rect-card" download>
+        <div class="rect-icon">⬇️</div>
+        <h3>Tableau de synthèse E5</h3>
+        <p>Télécharger le fichier .xlsx</p>
+        <span class="rect-tag">Télécharger</span>
       </a>
     </div>
-    <div style="margin-top:56px;padding:32px;border-radius:18px;background:var(--card);border:1px solid var(--border);">
-      <h3 style="margin-bottom:12px;">📝 Remarque</h3>
-      <p style="color:var(--text-muted);line-height:1.7;">Les documents signalés <em>« Document à fournir »</em> seront joints au dossier papier remis au jury. L'ensemble des pages du portfolio constitue la version numérique consultable lors de la soutenance E5/E6.</p>
+
+    <h3 style="margin:44px 0 14px;">Attestations de stage</h3>
+    <div class="attest-grid">
+      <a href="img/attestation-stage-1ere-annee.png" target="_blank" rel="noopener" class="attest-card">
+        <img src="img/attestation-stage-1ere-annee.png" alt="Attestation de stage 1ère année – Veoneer">
+        <div><strong>Attestation de stage – 1ʳᵉ année</strong><span>Veoneer France · 26/05/2026 au 26/06/2026</span></div>
+      </a>
+      <a href="img/attestation-stage-2eme-annee.png" target="_blank" rel="noopener" class="attest-card">
+        <img src="img/attestation-stage-2eme-annee.png" alt="Attestation de stage 2ème année – Veoneer (à venir)">
+        <div><strong>Attestation de stage – 2ᵉ année</strong><span>Veoneer France · document provisoire, stage à venir</span></div>
+      </a>
     </div>
+
+    <h2 class="section-title" style="margin-top:64px;margin-bottom:20px;">Épreuve <span class="accent">E6</span></h2>
+    <p style="color:var(--text-muted);">Contenu communiqué ultérieurement.</p>
   </div>
+
+
+  <dialog class="syn-dialog" id="synDialog" aria-labelledby="synTitle">
+    <div class="syn-head">
+      <div>
+        <p class="syn-eyebrow">BTS SIO · Session 2027 · Option SLAM</p>
+        <h2 id="synTitle">Tableau de synthèse <span class="accent">E5</span></h2>
+        <p class="syn-sub">Adane HAMICHI · Lycée La Châtaigneraie · 24 réalisations</p>
+      </div>
+      <div class="syn-actions">
+        <a href="tableau-synthese-e5.xlsx" download class="btn-outline">Télécharger (.xlsx)</a>
+        <button type="button" class="syn-close" data-syn-close aria-label="Fermer">✕</button>
+      </div>
+    </div>
+    <div class="syn-scroll">
+      <table class="syn-table">
+        <thead><tr><th class="syn-t">Réalisation professionnelle</th><th class="syn-p">Période</th><th class="syn-c"><span class="comp-pill c1">B1.1</span><small>Gérer le patrimoine informatique</small></th><th class="syn-c"><span class="comp-pill c2">B1.2</span><small>Répondre aux incidents et aux demandes</small></th><th class="syn-c"><span class="comp-pill c3">B1.3</span><small>Développer la présence en ligne</small></th><th class="syn-c"><span class="comp-pill c4">B1.4</span><small>Travailler en mode projet</small></th><th class="syn-c"><span class="comp-pill c5">B1.5</span><small>Mettre à disposition un service</small></th><th class="syn-c"><span class="comp-pill c6">B1.6</span><small>Organiser son développement professionnel</small></th></tr></thead>
+        <tbody>
+          <tr class="syn-sec"><td colspan="8">Réalisations en cours de formation</td></tr>
+          <tr><td class="syn-t">TP SQL</td><td class="syn-p">2025–2026</td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"></td><td class="syn-c"></td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"></td></tr>
+          <tr><td class="syn-t">Veille technologique</td><td class="syn-p">2025–2026</td><td class="syn-c"></td><td class="syn-c"></td><td class="syn-c"></td><td class="syn-c"></td><td class="syn-c"></td><td class="syn-c"><span class="syn-x">✓</span></td></tr>
+          <tr><td class="syn-t">Création d&#x27;applications console</td><td class="syn-p">2025–2026</td><td class="syn-c"></td><td class="syn-c"></td><td class="syn-c"></td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"><span class="syn-x">✓</span></td></tr>
+          <tr><td class="syn-t">Découverte et étude du fonctionnement des réseaux</td><td class="syn-p">2025–2026</td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"></td><td class="syn-c"></td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"><span class="syn-x">✓</span></td></tr>
+          <tr><td class="syn-t">Mise en place d&#x27;un site web CyberNews</td><td class="syn-p">2025–2026</td><td class="syn-c"></td><td class="syn-c"></td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"><span class="syn-x">✓</span></td></tr>
+          <tr><td class="syn-t">Mise en ligne d&#x27;un site web + FOG Project</td><td class="syn-p">2025–2026</td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"></td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"></td></tr>
+          <tr><td class="syn-t">Création d&#x27;un compte professionnel LinkedIn</td><td class="syn-p">2025–2026</td><td class="syn-c"></td><td class="syn-c"></td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"></td><td class="syn-c"></td><td class="syn-c"><span class="syn-x">✓</span></td></tr>
+          <tr><td class="syn-t">Challenge Root.me</td><td class="syn-p">2025–2026</td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"></td><td class="syn-c"></td><td class="syn-c"></td><td class="syn-c"><span class="syn-x">✓</span></td></tr>
+          <tr><td class="syn-t">W3C → Exploiter un référentiel</td><td class="syn-p">2025–2026</td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"></td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"></td><td class="syn-c"></td><td class="syn-c"><span class="syn-x">✓</span></td></tr>
+          <tr><td class="syn-t">TD Droits utilisateurs SQL (LCD)</td><td class="syn-p">2025–2026</td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"></td><td class="syn-c"></td><td class="syn-c"></td><td class="syn-c"></td></tr>
+          <tr><td class="syn-t">TP Linux : utilisateurs, groupes et permissions</td><td class="syn-p">2025–2026</td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"></td><td class="syn-c"></td><td class="syn-c"></td><td class="syn-c"></td></tr>
+          <tr><td class="syn-t">TP Windows : utilisateurs, groupes et droits NTFS</td><td class="syn-p">2025–2026</td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"></td><td class="syn-c"></td><td class="syn-c"></td><td class="syn-c"></td></tr>
+          <tr><td class="syn-t">TP Linux : gestion des paquets</td><td class="syn-p">2025–2026</td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"></td><td class="syn-c"></td><td class="syn-c"></td><td class="syn-c"></td></tr>
+          <tr><td class="syn-t">TP Partage Samba</td><td class="syn-p">2025–2026</td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"></td><td class="syn-c"></td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"></td></tr>
+          <tr><td class="syn-t">TP TrueNAS : un NAS pour les sauvegardes</td><td class="syn-p">2025–2026</td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"></td><td class="syn-c"></td><td class="syn-c"></td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"></td></tr>
+          <tr><td class="syn-t">Plan de sauvegarde sur 5 ans</td><td class="syn-p">2025–2026</td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"></td><td class="syn-c"></td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"></td><td class="syn-c"></td></tr>
+          <tr><td class="syn-t">TP Apache sous Ubuntu</td><td class="syn-p">2025–2026</td><td class="syn-c"></td><td class="syn-c"></td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"></td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"></td></tr>
+          <tr><td class="syn-t">TP Serveur IIS</td><td class="syn-p">2025–2026</td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"></td><td class="syn-c"></td><td class="syn-c"></td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"></td></tr>
+          <tr><td class="syn-t">TD Mentions légales et RGPD</td><td class="syn-p">2025–2026</td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"></td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"></td><td class="syn-c"></td><td class="syn-c"></td></tr>
+          <tr><td class="syn-t">Site WordPress (CMS)</td><td class="syn-p">2025–2026</td><td class="syn-c"></td><td class="syn-c"></td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"></td></tr>
+          <tr><td class="syn-t">Site e-commerce CyberShop</td><td class="syn-p">2025–2026</td><td class="syn-c"></td><td class="syn-c"></td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"></td></tr>
+          <tr><td class="syn-t">Missions OWASP et injection SQL</td><td class="syn-p">2025–2026</td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"></td><td class="syn-c"></td><td class="syn-c"></td><td class="syn-c"><span class="syn-x">✓</span></td></tr>
+          <tr><td class="syn-t">Formation JavaScript (Scrimba)</td><td class="syn-p">2025–2026</td><td class="syn-c"></td><td class="syn-c"></td><td class="syn-c"></td><td class="syn-c"></td><td class="syn-c"></td><td class="syn-c"><span class="syn-x">✓</span></td></tr>
+          <tr class="syn-sec"><td colspan="8">Réalisations en milieu professionnel — 1ʳᵉ année</td></tr>
+          <tr><td class="syn-t">Stage Veoneer – Application web CHSCT (5 semaines)</td><td class="syn-p">26/05/26 au 26/06/26</td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"><span class="syn-x">✓</span></td><td class="syn-c"><span class="syn-x">✓</span></td></tr>
+          <tr class="syn-sec"><td colspan="8">Réalisations en milieu professionnel — 2ᵉ année</td></tr>
+          <tr><td class="syn-t">Stage Veoneer – 2ᵉ année (à venir)</td><td class="syn-p">À venir</td><td class="syn-c"></td><td class="syn-c"></td><td class="syn-c"></td><td class="syn-c"></td><td class="syn-c"></td><td class="syn-c"></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </dialog>
+
   <footer class="footer">
     <div class="footer-inner">
       <span class="nav-logo">AH<span class="dot">.</span></span>
@@ -104,8 +128,7 @@
       <p>© 2026 Adane Hamichi</p>
     </div>
   </footer>
-  <script>
-    function toggleMenu(){document.getElementById('navLinks').classList.toggle('open');}
-  </script>
+
+  <script src="script.js"></script>
 </body>
 </html>
